@@ -1,4 +1,16 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+lib/
+
+# Datasets (large local files)
+dataset_telegram/
+dataset_twitter/
+
+# Generated outputs and caches
 *.html
 *.gexf
-/lib
-
+tco_cache.json
+domain_classification.json
