@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 venv/
 lib/
+plots/
 
 # Datasets (large local files)
 dataset_telegram/
