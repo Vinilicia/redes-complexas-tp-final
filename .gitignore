@@ -12,5 +12,7 @@ dataset_twitter/
 # Generated outputs and caches
 *.html
 *.gexf
+*.png
+*.csv
 tco_cache.json
 domain_classification.json
